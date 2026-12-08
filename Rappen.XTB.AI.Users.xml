@@ -1006,6 +1006,13 @@
     <ToolName>FetchXML Builder</ToolName>
     <Type>Free</Type>
     <Date>2026-11-30</Date>
-    <Published>2026-11-30T09:26:09.660659+00:00</Published>
+    <Published>2026-11-30T09:26:13Z</Published>
+  </AiUser>
+  <AiUser>
+    <InstallationId>2b45bf9d-3f4e-4098-a3f0-6b5cd23e148a</InstallationId>
+    <ToolName>FetchXML Builder</ToolName>
+    <Type>Free</Type>
+    <Date>2026-12-08</Date>
+    <Published>2026-12-08T22:49:11.5998849+00:00</Published>
   </AiUser>
 </ArrayOfAiUser>
