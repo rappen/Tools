@@ -1260,4 +1260,11 @@
     <Date>2026-10-19</Date>
     <Published>2026-10-19T14:25:35Z</Published>
   </Supporter>
+  <Supporter>
+    <InstallationId>9d2344e9-6fc5-439c-ad6f-73f546dcce57</InstallationId>
+    <ToolName>Plugin Trace Viewer</ToolName>
+    <Type>Contribute</Type>
+    <Date>2026-12-20</Date>
+    <Published>2026-12-20T16:45:05.2900277+00:00</Published>
+  </Supporter>
 </ArrayOfSupporter>
